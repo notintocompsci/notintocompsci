@@ -14,6 +14,14 @@ class Qy:
 | Software Engineer, UX | Legali AI | Oct 2025 – Mar 2026 |
 | Software Engineering Lab Assistant | ITB (College) | Aug 2024 - Jul 2026 |
 
+
+### Projects
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [Intellect](https://github.com/notintocompsci/Intellect) | Document-intelligence platform with OCR, asynchronous document ingestion, semantic search, citation-grounded RAG, and interactive knowledge graphs. | Python, FastAPI, PostgreSQL/pgvector, OpenAI, AWS S3/SQS, React |
+
+
 ### Tech Stack
 
 ```python
