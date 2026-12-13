@@ -12,6 +12,7 @@ class Qy:
 | Software Engineer, Fullstack | Paragon Technology and Innovation | Nov 2026 – Present |
 | Software Engineer, Backend | Halo AI (YC S22) | Apr 2026 – Jun 2026 |
 | Software Engineer, UX | Legali AI | Oct 2025 – Mar 2026 |
+| Software Engineering Lab Assistant | STEI ITB | Aug 2024 - Jul 2026 |
 
 ### Tech Stack
 
