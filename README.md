@@ -45,4 +45,6 @@ technologies = {
 
 ---
 
+> *"A moving man will eventually meet his luck."*
+
 [LinkedIn](https://linkedin.com/in/atqiyahaydar) · [LeetCode](https://leetcode.com/u/ashhforrd/) · [Email](mailto:atqiyahaydar15@gmail.com)
