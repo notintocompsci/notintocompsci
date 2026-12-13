@@ -9,9 +9,9 @@ class Qy:
 
 | Role | Company | Period |
 |---|---|---|
-| Software Engineer Intern | Paragon Technology and Innovation | Nov 2026 – Present |
-| Software Engineer | Halo AI (YC S22) | Apr 2026 – Jun 2026 |
-| Software Engineer | Legali AI | Oct 2025 – Mar 2026 |
+| Software Engineer, Fullstack | Paragon Technology and Innovation | Nov 2026 – Present |
+| Software Engineer, Backend | Halo AI (YC S22) | Apr 2026 – Jun 2026 |
+| Software Engineer, UX | Legali AI | Oct 2025 – Mar 2026 |
 
 ### Tech Stack
 
