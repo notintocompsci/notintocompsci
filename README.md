@@ -1,34 +1,39 @@
+```python
+class Qy:
+    role = "Software Engineer"
+    education = "B.Sc. in Informatics Engineering / Computer Science, 2026"
+
+```
+
+### Experience
+
+| Role | Company | Period |
+|---|---|---|
+| Software Engineer Intern | Paragon Technology and Innovation | Nov 2026 – Present |
+| Software Engineer | Halo AI (YC S22) | Apr 2026 – Jun 2026 |
+| Software Engineer | Legali AI | Oct 2025 – Mar 2026 |
+
+### Tech Stack
 
 ```python
+languages = ["Go", "Java", "TypeScript", "JavaScript", "Python", "SQL"]
 
-class Qy:
-    role = "Software & Applied AI Engineer"
-    education = "B.Sc. Computer Science, 2026"
-
-    interests = [
-        "Full Stack Engineering",
-        "Application Architecture & System Design",
-        "User Experience Engineering",
-        "Design Engineering",
-        "Distributed Systems",
-        "Applied AI",
-        "Open Source",
-    ]
-
-    languages = ["TypeScript", "Go", "Java", "Python", "SQL"]
-
-    technologies = {
-        "backend": ["Node.js", "NestJS", "Spring Boot", "gRPC"],
-        "data": ["PostgreSQL", "MongoDB", "Redis", "Kafka"],
-        "frontend": ["React", "Next.js", "Flutter"],
-        "infrastructure": ["AWS", "Docker", "GitHub Actions"],
-    }
-
-    currently = [
-        "Contributing to open source",
-        "Building reliable applications",
-        "Practicing DSA and system design",
-    ]
+technologies = {
+    "backend": ["Spring Boot", "Node.js", "Hono", "NestJS", "FastAPI", "REST", "GraphQL", "gRPC"],
+    "data": ["PostgreSQL", "MongoDB", "Redis", "Kafka"],
+    "frontend": ["React", "Next.js", "Nuxt", "Vue.js"],
+    "infrastructure": ["AWS (S3/SQS)", "Docker", "GitHub Actions"],
+    "testing": ["JUnit", "Jest", "pytest", "Postman"],
+}
 ```
+
+### Currently Learning
+
+- Practicing **DSA** (500+ LeetCode problems solved) and actively participating in coding contests.
+- Studying **High-Level Design (HLD)** and **Low-Level Design (LLD)**.
+- Learning **Rust**.
+- Exploring **Software Engineering for Machine Learning (ML Systems)**, **Site Reliability Engineering (SRE)**, and **Cloud / Infrastructure Software Engineering**.
+
+---
 
 [LinkedIn](https://linkedin.com/in/atqiyahaydar) · [LeetCode](https://leetcode.com/u/ashhforrd/) · [Email](mailto:atqiyahaydar15@gmail.com)
